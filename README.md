@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=HTEN+(Hyper+Ten);An+Experimental+Independent+Language;Own+Syntax.+Own+Runtime.+Own+Ecosystem." alt="HTEN animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=HTEN+(Hyper+Ten);An+Experimental+Independent+Language." alt="HTEN animated introduction" />
 
 **An experimental independent programming language**
 
