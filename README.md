@@ -155,18 +155,18 @@ else:{}
 
 ```hten
 ten.lop{
-for i in range("5");
-    ten.p"i"
+for i in range(5);
+    ten.p"(i)"
 }
 ```
 
 ```hten
 ten.lop{
 
-    "i"= 0
-while ("i") < 5;
-    ten.p"i"
-    "i"+= 1
+    "(i)"= 0
+while (i) < 5;
+    ten.p"(i)"
+    "(i)"+= 1
 }
 ```
 
