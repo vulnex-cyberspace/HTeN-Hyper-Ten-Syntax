@@ -137,7 +137,7 @@ if{marks >= 90};
     ten.p"A+"
 elif {marks >= 80};
     ten.p"A"
-else:{}
+else{};
     ten.p"Below A"
 ```
 
