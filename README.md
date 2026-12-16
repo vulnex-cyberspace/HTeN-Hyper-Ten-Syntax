@@ -1,1 +1,0 @@
-# HTeN-Hyper-Ten-Syntax
